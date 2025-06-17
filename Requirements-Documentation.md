@@ -37,3 +37,26 @@ Understanding proven mechanisms and potential issues helps ensure an engaging ga
 
 
 # Functional Requirements
+
+### Click Cookie to Increase Score
+
+
+### Display Current Cookie Count
+
+
+### Buy Automatic Clicking Upgrades
+
+
+### Purchase Click Upgrades
+
+
+### Scale Cost of Upgrades With Quantity Owned
+
+
+### Persistent Save of Game Data
+
+
+### Load Previous Game Data on Startup
+
+
+### Offline Progress Calculation
