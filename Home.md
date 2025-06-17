@@ -5,6 +5,9 @@ I am Alex Baier, a dual major at Western University in Data Science and Business
 This is the original inspiration of this project: [The Real Cookie Clicker](https://orteil.dashnet.org/cookieclicker/)
 
 Please use the right sidebar or links below to navigate through the Wiki's directory:
+
 [[Requirements Documentation]]
+
 [[Design Documentation]]
+
 [[Testing Documentation]]
