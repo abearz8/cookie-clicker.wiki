@@ -1,5 +1,5 @@
-# Class Diagram
+## [[Class Diagram]]
 
-# Architecture Diagram
+## [[Architecture Diagram]]
 
-# UI Mockup
+## [[UI Mockup]]
