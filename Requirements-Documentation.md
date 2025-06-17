@@ -9,17 +9,17 @@
 * Simplicity is essential and the game needs to be able to be left running in the background
 
 ### Common problems and solutions encountered in domain
-**Problem:** Confusing AI as the number of CPS agents increases it becomes more overwhelming
+**Problem 1:** Confusing AI as the number of CPS agents increases it becomes more overwhelming
 
-**Solution:** Group assets together and copy the existing proven UI from Cookie Clicker
+**Solution 1:** Group assets together and copy the existing proven UI from Cookie Clicker
 
-**Problem:** No offline storage or saving which doesn't allow for idle money making
+**Problem 2:** No offline storage or saving which doesn't allow for idle money making
 
-**Solution:** Program will use standardized time and logs of play to decided awards for time passed
+**Solution 2:** Program will use standardized time and logs of play to decided awards for time passed
 
-**Problem:** Lack of goal or motivation in continuing the game
+**Problem 3:** Lack of goal or motivation in continuing the game
 
-**Solution:** Base game off proven Cookie Clicker app, and included items that are hard out of reach unless users play enough to incentive play
+**Solution 3:** Base game off proven Cookie Clicker app, and included items that are hard out of reach unless users play enough to incentive play
 
 ### How can understanding this domain improve or accelerate development? 
 Understanding proven mechanisms and potential issues helps ensure an engaging game is made, and code is modularized as to add more mechanics as the app grows more like the original Cookie Clicker. 
