@@ -1,5 +1,3 @@
-# Domain Analysis
-
 ## Software domain and target audience of project:
 * This app falls into the game domain and idle clicker subdomain because it is a game in which users are playing in a loop of purchasing items to be able to make more currency to purchase more items. It is targeted at browser users across devices and children or young adults who are casual gamers and developers who want to study and improve their skill in game design.
 
