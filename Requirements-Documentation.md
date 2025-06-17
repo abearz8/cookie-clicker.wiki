@@ -1,5 +1,5 @@
-# [[Domain Analysis]]
+## [[Domain Analysis]]
 
-# [[Non Functional Requirements]]
+## [[Non Functional Requirements]]
 
-# [[Functional Requirements]]
+## [[Functional Requirements]]
