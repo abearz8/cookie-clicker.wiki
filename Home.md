@@ -1,4 +1,1 @@
-Welcome to the cookie-clicker wiki!
-
-
-[[Functional Requirements]]
+Welcome to the cookie-clicker Wiki, please use the right sidebar to navigate through the directory.
