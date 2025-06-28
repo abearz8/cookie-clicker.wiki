@@ -6,7 +6,6 @@
 3. [[Design Documentation]]
     1. [[Class Diagram]]
     2. [[Architecture]]
-    3. [[UI Mockup]]
 4. [[Testing Documentation]]
     1. [[Integration Testing]]
     2. [[System Testing]]
