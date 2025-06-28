@@ -28,7 +28,7 @@
 | **Scenario:** | User is on the main screen with a cookie in the middle > user clicks cookie > score increases |
 | **Exceptions:** | Errors could arrive but will be caught. Cookie is always clickable |
 | **Priority:** | 10 - Highest |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/ClickCookie.png) |
 
 ## Display Current Cookie Count
 | **Category** | **Description** |
