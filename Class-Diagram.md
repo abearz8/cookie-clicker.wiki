@@ -1,1 +1,1 @@
-a
+![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/ClassDiagram.jpg)
