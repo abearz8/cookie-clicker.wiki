@@ -41,7 +41,7 @@
 | **Scenario:** | change in cookies happens > reflect it to the user's browser |
 | **Exceptions:** | Errors could arrive but will be caught |
 | **Priority:** | 10 - Highest |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/UpdateScore.png) |
 
 ## Buy Upgrades
 | **Category** | **Description** |
@@ -54,7 +54,7 @@
 | **Scenario:** | User clicks on icon > has enough cookies > upgrade enhances stats |
 | **Exceptions:** | When the user doesn't have enough cookies |
 | **Priority:** | 5 - Medium |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/PurchaseUpgrade.png) |
 
 ## Scale Cost of Upgrades With Quantity Owned
 | **Category** | **Description** |
@@ -67,7 +67,7 @@
 | **Scenario:** | Item is purchased such as click enhancer, then increase cost to buy next one |
 | **Exceptions:** | Errors could arrive but will be caught |
 | **Priority:** | 5 - Medium |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/IncreasePrice.png) |
 
 ## Persistent Save of Game Data
 | **Category** | **Description** |
@@ -80,7 +80,7 @@
 | **Scenario:** | User data is saved every second, and when the user closes their tab a file is stored locally with that information |
 | **Exceptions:** | Errors could arrive but will be caught |
 | **Priority:** | 3 - Low |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/SaveGame.png) |
 
 ## Load Previous Game Data on Startup
 | **Category** | **Description** |
@@ -93,7 +93,7 @@
 | **Scenario:** | User opens the tab and all their information from a previous session is already there |
 | **Exceptions:** |  |
 | **Priority:** | 3 - Low |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/LoadGame.png) |
 
 ## Offline Progress Calculation
 | **Category** | **Description** |
@@ -106,7 +106,7 @@
 | **Scenario:** | User comes back to game > data loaded in > cookies earned idle are shown and added to balance |
 | **Exceptions:** |  |
 | **Priority:** | 2 - Low |
-| **Activity Diagram:** |  |
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/CalcTimeAway.png) |
 
 ## Developer Controls
 | **Category** | **Description** |
@@ -119,6 +119,4 @@
 | **Scenario:** | Dev working on game presses dev button > given many cookies > can experiment with gameplay |
 | **Exceptions:** | Data from dev session doesn't save or else that'd be unfair |
 | **Priority:** | 8 - High |
-| **Activity Diagram:** |  |
-
-# Use Case Diagram
+| **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/DevControls.png) |
