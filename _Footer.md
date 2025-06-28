@@ -1,1 +1,1 @@
-[[/Wiki-images/ClassDiagram.jpg|UML Class Digram for whole project]] 
+![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/ClassDiagram.jpg)
