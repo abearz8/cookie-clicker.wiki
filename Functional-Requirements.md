@@ -120,3 +120,6 @@
 | **Exceptions:** | Data from dev session doesn't save or else that'd be unfair |
 | **Priority:** | 8 - High |
 | **Activity Diagram:** | ![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/DevControls.png) |
+
+# Use Case Diagram
+![](https://github.com/abearz8/cookie-clicker/blob/main/Wiki-Images/Use%20Case%20Diagram.png)
