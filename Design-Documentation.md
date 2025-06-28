@@ -1,3 +1,3 @@
-## [[Class Digram]]
+## [[Class Diagram]]
 
-## [[Architecture Diagram]]
+## [[Architecture]]
